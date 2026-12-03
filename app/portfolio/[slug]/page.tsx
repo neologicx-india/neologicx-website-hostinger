@@ -111,7 +111,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
           },
           {
             label: "Discuss on WhatsApp",
-            href: "https://wa.me/919414138620",
+            href: "https://wa.me/919414138694",
             theme: "whatsapp",
           },
         ]}

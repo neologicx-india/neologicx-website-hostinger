@@ -35,6 +35,7 @@ const servicePages = [
   { name: 'Ecommerce Website Development', url: '/ecommerce-website-development-shoppingcart' },
   { name: 'Mobile App Development (Android, iOS)', url: '/mobile-app-development-android-ios-flutter' },
   { name: 'MVP Development Startup', url: '/mvp-development-startup' },
+  { name: 'Neospace Workplace', url: '/neospace-workplace' },
   { name: 'Order Management System', url: '/order-management-system' },
   { name: 'Product Engineering', url: '/product-engineering' },
   { name: 'SaaS Development Services', url: '/saas-development-services' },

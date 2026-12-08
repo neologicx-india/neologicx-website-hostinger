@@ -24,6 +24,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/industries',
     '/mobile-app-development-android-ios-flutter',
     '/mvp-development-startup',
+    '/neospace-workplace',
     '/order-management-system',
     '/portfolio',
     '/privacy-policy',

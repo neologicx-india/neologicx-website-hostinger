@@ -1,4 +1,4 @@
-import { Building2, MessagesSquare, ShoppingBag, GraduationCap, Users } from 'lucide-react';
+import { Building2, MessagesSquare, ShoppingBag, GraduationCap, Layers } from 'lucide-react';
 
 export const solutionsData = [
   // {
@@ -10,6 +10,15 @@ export const solutionsData = [
   //   targetUser: 'Product Owners & Business Leaders',
   //   href: '/engagement-models'
   // },
+  {
+    title: 'Neospace Workplace',
+    description: 'A connected project management platform uniting project tracking, employee attendance, payroll, team communication, invoicing, expense tracking and reporting.',
+    icon: Layers,
+    image: '/images/solution_neospace.png',
+    features: ['Projects, Tasks & Time Tracking', 'Attendance, Payroll & Team Chat', 'Invoices, Expenses & Bank Reconciliation'],
+    targetUser: 'Operations Teams & Business Leaders',
+    href: '/neospace-workplace'
+  },
   {
     title: 'Construction Operations',
     description: 'Coordinate multiple sites, material movement, workforce records, petty expenses and vendor payments from a shared operational view.',

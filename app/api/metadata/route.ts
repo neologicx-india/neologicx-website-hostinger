@@ -128,7 +128,7 @@ const mockMetadataDb: Record<string, any> = {
     description: 'Manage admissions, attendance, academic records, fees, communication and parent/teacher workflows through a configurable school platform.',
     keywords: ['school management system', 'education software', 'student information system', 'academic ERP'],
   },
-  '/neospace-workplace': {
+  '/neospace-project-management-software': {
     title: 'NeoSpace — A Connected Workplace for Business Operations | Neologicx',
     description: 'NeoSpace is a project management platform that brings project management, employee operations, team communication, invoicing, expense tracking, and reporting into one workspace.',
     keywords: ['NeoSpace', 'Neospace Workplace', 'project management platform', 'business management software', 'employee operations and payroll software'],

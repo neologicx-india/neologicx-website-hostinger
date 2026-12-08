@@ -17,7 +17,7 @@ export const solutionsData = [
     image: '/images/solution_neospace.png',
     features: ['Projects, Tasks & Time Tracking', 'Attendance, Payroll & Team Chat', 'Invoices, Expenses & Bank Reconciliation'],
     targetUser: 'Operations Teams & Business Leaders',
-    href: '/neospace-workplace'
+    href: '/neospace-project-management-software'
   },
   {
     title: 'Construction Operations',

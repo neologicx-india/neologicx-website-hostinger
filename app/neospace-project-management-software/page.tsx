@@ -4,15 +4,15 @@ import NeospaceClient from '@/components/neospace-client';
 import RelatedSolutions from '@/components/related-solutions';
 
 export async function generateMetadata() {
-  return await getDynamicMetadata('/neospace-workplace');
+  return await getDynamicMetadata('/neospace-project-management-software');
 }
 
-export default function NeospaceWorkplacePage() {
+export default function NeospaceProjectManagementSoftwarePage() {
   return (
     <>
-      <DynamicStructuredData slug="neospace-workplace" />
+      <DynamicStructuredData slug="neospace-project-management-software" />
       <NeospaceClient />
-      <RelatedSolutions currentPath="/neospace-workplace" />
+      <RelatedSolutions currentPath="/neospace-project-management-software" />
     </>
   );
 }

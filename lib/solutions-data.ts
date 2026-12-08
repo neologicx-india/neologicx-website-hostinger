@@ -11,7 +11,7 @@ export const solutionsData = [
   //   href: '/engagement-models'
   // },
   {
-    title: 'Neospace Workplace',
+    title: 'Neospace Project Management Solution',
     description: 'A connected project management platform uniting project tracking, employee attendance, payroll, team communication, invoicing, expense tracking and reporting.',
     icon: Layers,
     image: '/images/solution_neospace.png',

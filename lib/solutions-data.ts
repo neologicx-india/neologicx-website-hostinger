@@ -2,7 +2,7 @@ import { Building2, MessagesSquare, ShoppingBag, GraduationCap, Layers } from 'l
 
 export const solutionsData = [
   // {
-  //   title: 'Engagement Models',
+  //   title: 'Engagement Models ',
   //   description: 'A well-structured software engagement makes ownership, priorities, communication and cost easier to manage.',
   //   icon: Users,
   //   image: '/images/solution_engagement.png',
